@@ -1,3 +1,3 @@
 # Trabalho-Aeds-Fes
-Trabalho interdisiplinar da puc 
+Trabalho Interdisciplinar da PUC
 teste
